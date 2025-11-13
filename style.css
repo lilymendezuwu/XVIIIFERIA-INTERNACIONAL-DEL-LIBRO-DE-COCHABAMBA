@@ -1,0 +1,482 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #601013, #C18F78);
+  padding: 0.5% 0.5%;
+  padding-right: 7%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 100vw;
+}
+
+.logo img {
+  height: 5vh;
+  width: auto;
+  border-radius: 5%;
+}
+
+.lista {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 5rem;
+  flex-wrap: nowrap;
+}
+
+.lista a {
+  text-decoration: none;
+  color: white;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 100%;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.lista a:hover {
+  color: #601013;
+}
+
+.hero{
+  width: 100%;
+  height: 80%;
+  background-image: linear-gradient(
+      rgba(0, 0, 0, 0.7), 
+      rgba(0, 0, 0, 0.4)
+    ), url(https://images.pexels.com/photos/7978986/pexels-photo-7978986.jpeg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding: 10% 20%;
+}
+.hero_contenido{
+  max-width: 80%;
+}
+.hero h1{
+  font-size: 300%;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: #831516;
+  margin-bottom: 2%;
+  text-shadow: 0 0.3vw 0.4vw #000;
+}
+.hero p{
+  font-size: 150%;
+  font-family:'Fira Code', monospace;
+  color: #FBE9E9;
+  line-height: 1.5;
+  margin-bottom: 8%;
+}
+.boton_hero{
+  background-color: #831516;
+  color: #fff;
+  text-decoration: none;
+  padding: 1.5% 4%;
+  border-radius: 2rem;
+  font-size: clamp(0.9rem, 1.2vw, 1rem);
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.boton_hero:hover{
+  background-color: #C18F78;
+  transform: scale(1.05);
+}
+.beneficios{
+  width: 100%;
+  text-align: center;
+  padding: 5% 10%;
+}
+.beneficios h2{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: #831516;
+  font-size: 180%;
+  margin-bottom: 2%;
+}
+.cards_container{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3%;
+}
+.card{
+  background-color: #F0E7C8;
+  width: 40%;
+  padding: 2%;
+  margin-top: 5%;
+  border-radius: 2rem;
+  box-shadow: 0 0.5vw 1vw rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.card:hover{
+  transform: translateY(-3%);
+  box-shadow: 0 1vw 2vw rgba(0, 0, 0, 0.2);
+}
+.card p{
+  font-size: 110%;
+  font-family:'Fira Code', monospace;
+  color: #130303;
+}
+.card img{
+  width: 20%;
+  height: auto;
+  margin-top: 1%;
+  margin-bottom: 2.5%;
+}
+
+.autores{
+  width: 100%;
+  text-align: center;
+  padding: 5% 10%;
+  box-sizing: border-box;
+  background-color: #831516;
+}
+.autores h2{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: #fff;
+  font-size: 180%;
+  margin-bottom: 7%;
+}
+.autores_container{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3%;
+}
+.autor_card{
+  background-color: #fff;
+  width: 22%;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 0.4vw 0.8vw rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.autor_card:hover{
+transition: transform 0.5s ease, box-shadow 0.3s ease;
+transform: translateY(-2%);
+box-shadow: 0 1vw 2vw rgba(0, 0, 0, 0.15);
+}
+.autor_card img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.autor_card h3{
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 120%;
+  color: #831516;
+  margin-top: 6%;
+
+}
+.autor_card p{
+  font-size: 100%;
+  font-family:'Fira Code', monospace;
+  color: #831516;
+  margin-top: 8%;
+  margin-bottom: 8%;
+}
+
+.informacion{
+  padding: 3% 5%;
+}
+.informacion h2{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: #831516;
+  font-size: 180%;
+  margin-bottom: 7%;
+  margin-top: 5%;
+  text-align: center;
+}
+.galeria_info{
+  display: grid;
+  grid-template-rows: 100%;
+  grid-template-columns: 1fr;
+  gap: 3%;
+}
+.mapa{
+  width: 100%;
+  height: 90%;
+}
+.mapa img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 1vw;
+}
+.info{
+  display: flex;
+  justify-content: space-between;
+  gap: 3%;
+  padding-right: 2%;
+  align-items: center;
+}
+.horarios, .entradas {
+  background-color: #fff;
+  width: 50%;
+  padding: 0%;
+  margin-top: 0.5%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 1vw 1vw rgba(0, 0, 0, 0.2);
+}
+.informacion h3{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: #831516;
+  font-size: 170%;
+  text-align: center;
+  margin-top: 0.5%;
+  margin-bottom: 10%;
+}
+.informacion p{
+font-family: 'Fira Code', monospace;
+color: #fff;
+margin-top: 8%;
+padding: 5%;
+}
+
+.galeria{
+  width: 100%;
+  background-color: #831516;
+  text-align: center;
+  padding: 5% 10%;
+}
+.galeria_container{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2%;
+}
+.galeria_container img{
+  width: 32%;
+  object-fit: cover;
+  border-radius: 1rem;
+  margin-bottom: 3%;
+}
+.boton_galeria{
+  background-color: #601013;
+  color: #fff;
+  text-decoration: none;
+  padding: 1.5% 4%;
+  border-radius: 2rem;
+  font-size: clamp(0.9rem, 1.2vw, 1rem);
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.boton_galeria:hover{
+  background-color: #C18F78;
+  transform: scale(1.05);
+}
+.footer{
+  width: 100%;
+  padding: 5% 5%;
+  text-align: center;
+  background-color: #F0E7C8;
+}
+.footer_container{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  text-align: left;
+  margin-bottom: 3%;
+}
+.footer_logo{
+  width: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footer_logo img{
+  width: 90%;
+  height: auto;
+  max-width: 180px;
+}
+.footer_links{
+  display: flex;
+  justify-content: space-between;
+  width: 20%;
+}
+.footer_links h4{
+  margin-bottom: 8%;
+  font-size: 120%;
+  color: #831516;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.footer_links ul{
+  list-style: none;
+  padding: 0%;
+}
+.footer_links li{
+  margin-bottom: 6%
+}
+.footer_links a{
+  color: #831516;
+  text-decoration: none;
+  font-size: 110%;
+  font-family: 'Fira Code', monospace;
+}
+.footer_links a:hover {
+  transition: color 0.3s ease;
+  color: #C18F78;
+}
+.unete{
+  width: 25%;
+}
+.unete h4{
+  margin-bottom: 10%;
+  font-size: 110%;
+  color: #831516;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.unete input{
+  width: 90%;
+  padding: 4%;
+  border: 1px solid #601013;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  color: #601013;
+  background-color: #F0E7C8;
+}
+
+@media (max-width: 1024px) {
+  .lista {
+    gap: 2rem;
+  }
+
+  .hero {
+    padding: 15% 5%;
+  }
+
+  .cards_container {
+    justify-content: center;
+  }
+
+  .card {
+    width: 45%;
+  }
+
+  .autor_card {
+    width: 45%;
+  }
+
+  .galeria_container img {
+    width: 48%;
+  }
+
+  .footer_container {
+    justify-content: space-around;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 3% 0;
+  }
+
+  .lista {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .lista a {
+    font-size: 1rem;
+  }
+
+  .hero {
+    padding: 20% 5%;
+    height: auto;
+  }
+
+  .hero h1 {
+    font-size: 180%;
+  }
+
+  .hero p {
+    font-size: 110%;
+  }
+
+  .cards_container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+
+  .autores_container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .autor_card {
+    width: 90%;
+    margin-bottom: 5%;
+  }
+
+  .info {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .horarios, .entradas {
+    width: 90%;
+    margin-bottom: 5%;
+  }
+
+  .galeria_container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .galeria_container img {
+    width: 90%;
+  }
+
+  .footer_container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer_logo,
+  .footer_links,
+  .unete {
+    width: 100%;
+    margin-bottom: 5%;
+  }
+
+  .footer_links ul {
+    padding: 0;
+  }
+
+  .footer_links h4 {
+    margin-bottom: 3%;
+  }
+
+  .unete input {
+    width: 80%;
+    padding: 8px;
+    border-radius: 1rem;
+    border: 1px solid #831516;
+  }
+}
